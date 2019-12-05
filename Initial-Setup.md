@@ -3,15 +3,15 @@ Welcome to the notification-service wiki!
 For this micro-service, you will need to add a number of environment variables. This iteration of the micro-service uses an Amazon RDS instance and SQS Message Queue. You should have a credentials setup for the notification-service to access the message queue, and IP permissions for accessing the database. The Access 
 
 RDS (Relational Database) Environment Variables
-ADMIN_ENDPOINT - RDS Endpoint for your notifications database.
-ADMIN_ROLE - RDS Database master role
-ADMIN_PASS - RDS Database password
+* ADMIN_ENDPOINT - RDS Endpoint for your notifications database.
+* ADMIN_ROLE - RDS Database master role
+* ADMIN_PASS - RDS Database password
 
 SQS (Message Queue) Environment Variables
-MESSAGING_ACCESS_KEY - SQS Access Key
-MESSAGING_SECRET_ACCESS_KEY - SQS Access Key Secret
-MESSAGING_REGION - AWS messaging region Ex. us-east-1 for N.Virginia
-MESSAGING_QUEUE_URL - URL for the SQS queue
+* MESSAGING_ACCESS_KEY - SQS Access Key
+* MESSAGING_SECRET_ACCESS_KEY - SQS Access Key Secret
+* MESSAGING_REGION - AWS messaging region Ex. us-east-1 for N.Virginia
+* MESSAGING_QUEUE_URL - URL for the SQS queue
 
 Once you have these environment variables, can create the project inside of your IDE.
 

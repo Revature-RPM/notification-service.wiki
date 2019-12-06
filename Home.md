@@ -1,1 +1,5 @@
 Welcome to the notification-service wiki!
+
+This micro-service is meant to provide an endpoint for an application to access messages. The messages are stored using a single-table inheritance strategy with a discriminator column. The means that instead of using relations between tables to store different types of notifications, each type is stored in a single table where the discriminator column lets you choose what type of notification you want to read.
+
+In addition, this application listens to an Amazon SQS Message Queue and *requires credentials to access one*. Read the Initial Setup page to see what environment variables you will need to configure. This includes access to an AWS RDS instance for persistence. In general, the goal is to read the message queue and save the notifications. Then, other services in your application can use the endpoints in the application to read notifications and change the state between "read" and "unread". See the Endpoints page for more specific information about this service's endpoints.

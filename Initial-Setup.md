@@ -1,5 +1,3 @@
-Welcome to the notification-service wiki!
-
 For this micro-service, you will need to add a number of environment variables. This iteration of the micro-service uses an Amazon RDS instance and SQS Message Queue. You should have a credentials setup for the notification-service to access the message queue, and IP permissions for accessing the database. Best practice for AWS access includes using an IAM user assigned with the least privilege necessary to access required services. In addition, you should use a temporary access key/secret key pair for the user you created.
 
 RDS (Relational Database) Environment Variables

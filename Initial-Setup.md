@@ -11,6 +11,10 @@ SQS (Message Queue) Environment Variables
 * MESSAGING_REGION - AWS messaging region Ex. us-east-1 for N.Virginia
 * MESSAGING_QUEUE_URL - URL for the SQS queue
 
+JWT (Java Web Token) Environment Variables
+* RPM_ZUUL_ACCESS_HEADER
+* RPM_ZUUL_ACCESS_SALT
+
 Once you have these environment variables, can create the project inside of your IDE.
 
 You should create a Simple Maven Project named notification-service, then import the project from the repo URL. Next, do a maven update so your project will read the pom file and update dependencies.

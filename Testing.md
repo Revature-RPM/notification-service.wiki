@@ -1,5 +1,5 @@
 # Technologies
-We use Junit and Mockito to test our controller and service layer
+We use Junit and Mockito to test our controller and service layer implementing every possible scenarios.
 
 ## Controller Test
 These are the test cases for the controller test
